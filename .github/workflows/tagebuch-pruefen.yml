@@ -1,0 +1,20 @@
+# Prüft das Tagebuch automatisch: bei jedem Push auf main und in jedem Pull Request.
+name: Tagebuch prüfen
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  pruefen:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Dateien aus dem Repo holen
+        uses: actions/checkout@v7
+
+      - name: Einträge prüfen
+        run: python3 pruefen.py
