@@ -12,3 +12,4 @@ Jeder Eintrag beantwortet drei Fragen: Was habe ich gelernt? Welches Problem gab
 
 | Tag | Datum | Thema |
 | --- | --- | --- |
+| [1](tag1.md) | 11.12.2026 | Wenn eine Grenze doppelt gilt |
