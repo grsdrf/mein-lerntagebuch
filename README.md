@@ -1,0 +1,14 @@
+# Mein Lerntagebuch
+
+Sieben Tage Entwicklertagebuch von Mirko Görsdorf, 11. bis 17. Dezember 2026. Aufgabe M2.3.1 im
+Vibe-Coding-Bootcamp von [Digitale Leute](https://digitale-leute.de) (DL Education GmbH).
+
+Es geht um **VARAMI**: eine Software, mit der Vereine, Hochschulsport und Rehasportanbieter Kurse, Mitglieder,
+Zahlungen und Abrechnungen verwalten. Ich baue sie zusammen mit KI-Agenten in Claude Code.
+
+Jeder Eintrag beantwortet drei Fragen: Was habe ich gelernt? Welches Problem gab es? Wie habe ich es gelöst?
+
+## Einträge
+
+| Tag | Datum | Thema |
+| --- | --- | --- |
