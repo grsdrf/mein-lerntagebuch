@@ -16,3 +16,4 @@ Jeder Eintrag beantwortet drei Fragen: Was habe ich gelernt? Welches Problem gab
 | [2](tag2.md) | 12.12.2026 | Der Schalter ohne Kabel |
 | [3](tag3.md) | 13.12.2026 | Der Blick aufs echte Gerät |
 | [4](tag4.md) | 14.12.2026 | Antworten zum Antippen · Erst verstehen, dann bauen |
+| [5](tag5.md) | 15.12.2026 | Gesperrt, aber warum? |
