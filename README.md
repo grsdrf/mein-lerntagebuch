@@ -19,3 +19,4 @@ Jeder Eintrag beantwortet drei Fragen: Was habe ich gelernt? Welches Problem gab
 | [5](tag5.md) | 15.12.2026 | Gesperrt, aber warum? |
 | [6](tag6.md) | 16.12.2026 | Was heißt hier „offen“? |
 | [7](tag7.md) | 17.12.2026 | Erst beschriften, dann packen |
+| [8](tag8.md) | 18.12.2026 | Welche Fassung galt? |

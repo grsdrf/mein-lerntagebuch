@@ -35,4 +35,4 @@ for zeile in fehler:
     print("✗", zeile)
 if fehler:
     sys.exit(1)
-print(f"✓ Alles in Ordnung: {len(eintraege)} von 7 Einträgen geprüft.")
+print(f"✓ Alles in Ordnung: {len(eintraege)} Einträge geprüft.")
